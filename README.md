@@ -42,7 +42,7 @@ A seção de tecnologias do site também apresenta linguagens e ferramentas util
 | Projeto | Proposta | Repositório |
 | --- | --- | --- |
 | AtivAI | Geração de atividades pedagógicas com IA e exportação em PDF | [Ver código](https://github.com/rafaelaboldt/ativai) |
-| Digital Agency | Página responsiva para apresentação de uma agência digital | [Ver código](https://github.com/rafaelaboldt/projetos-front-end/tree/main/digital-agency) |
+| Nexolar | Imobiliária digital com catálogo, filtros, propostas, visitas e área administrativa | [Ver código](https://github.com/rafaelaboldt/imobiliaria_nexolar) |
 | Food | Página de restaurante com cardápio, avaliações e contato | [Ver código](https://github.com/rafaelaboldt/projetos-front-end/tree/main/food) |
 | HardwareVision AI | Identificação de componentes de hardware por imagem | [Ver código](https://github.com/rafaelaboldt/HardwareVision-AI) |
 

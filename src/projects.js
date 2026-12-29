@@ -23,23 +23,25 @@ export const projects = [
       "A API em Express monta o pedido com orientações pedagógicas e envia os dados ao OpenRouter. O frontend usa Marked para apresentar a resposta em HTML. Na exportação, o Puppeteer transforma a atividade em PDF, preservando a formatação para impressão.",
   },
   {
-    id: "digital-agency",
-    img: "agency",
-    name: "Digital Agency",
-    area: "Frontend",
-    repo: "projetos-front-end/tree/main/digital-agency",
+    id: "nexolar",
+    img: "nexolar",
+    name: "Nexolar",
+    area: "Full stack",
+    repo: "imobiliaria_nexolar",
     tech: [
-      ["HTML", "Estrutura da página"],
-      ["CSS", "Layout responsivo"],
+      ["React e TypeScript", "Interface do cliente e painel administrativo"],
+      ["Tailwind CSS", "Estilos e layout responsivo"],
+      ["Node.js e Express", "API REST e autenticação"],
+      ["Prisma e PostgreSQL", "Modelagem e persistência dos dados"],
     ],
     intro:
-      "Uma página responsiva que apresenta os serviços, clientes e depoimentos de uma agência digital.",
+      "Uma imobiliária digital com busca de imóveis, envio de propostas, agendamento de visitas e painel de gestão.",
     problem:
-      "Como apresentar serviços diferentes em uma página longa sem perder a continuidade da leitura? O projeto explora ritmo visual e hierarquia com tipografia, ilustrações e espaço em branco.",
+      "Projeto acadêmico desenvolvido em equipe para a disciplina de Programação Full Stack. A proposta é conectar a busca de imóveis do cliente à rotina administrativa da imobiliária, reunindo catálogo, propostas e visitas na mesma aplicação.",
     design:
-      "A abertura aproxima a proposta da agência do botão de contato. Os clientes aparecem logo abaixo. A alternância entre texto e imagem separa os serviços antes de uma seção de depoimentos e de um novo convite para conversar.",
+      "A busca aparece na abertura, enquanto os filtros permitem refinar os imóveis por cidade, tipo e modalidade de negócio. Cada imóvel tem uma página de detalhes com opções de proposta e agendamento. O histórico fica em Minhas interações, e a administração tem uma navegação própria para imóveis, clientes, propostas e visitas.",
     build:
-      "A estrutura usa HTML e folhas de estilo separadas para a base e as adaptações responsivas. Em telas de até 468 px, a abertura muda de duas colunas para uma pilha vertical e a navegação dá lugar a um menu compacto.",
+      "O frontend usa React, TypeScript, Tailwind CSS e React Router. Uma API REST em Node.js e Express trata autenticação, regras de negócio e operações do catálogo. O Prisma integra a aplicação ao PostgreSQL, com modelos para os imóveis e as interações dos clientes.",
   },
   {
     id: "food",
